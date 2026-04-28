@@ -1,0 +1,35 @@
+UserID,Movie,Rating,Genre
+1,Inception,5,Sci-Fi
+1,Interstellar,5,Sci-Fi
+1,The Dark Knight,4,Action
+1,Tenet,4,Sci-Fi
+2,Titanic,5,Romance
+2,The Notebook,4,Romance
+2,La La Land,4,Romance
+2,Pride and Prejudice,5,Romance
+3,Inception,4,Sci-Fi
+3,The Matrix,5,Sci-Fi
+3,Avatar,4,Sci-Fi
+3,Gravity,4,Sci-Fi
+4,Avengers,5,Action
+4,Iron Man,4,Action
+4,Thor,4,Action
+4,Hulk,3,Action
+5,Spider-Man,5,Action
+5,Batman Begins,4,Action
+5,Superman Returns,3,Action
+6,Frozen,5,Animation
+6,Toy Story,4,Animation
+6,Moana,4,Animation
+7,The Conjuring,4,Horror
+7,Insidious,4,Horror
+7,Annabelle,3,Horror
+8,Shutter Island,5,Thriller
+8,Gone Girl,4,Thriller
+8,Se7en,5,Thriller
+9,The Godfather,5,Crime
+9,Scarface,4,Crime
+9,Goodfellas,5,Crime
+10,Gladiator,5,History
+10,Troy,4,History
+10,300,4,History
